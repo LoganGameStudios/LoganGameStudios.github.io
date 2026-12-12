@@ -48,6 +48,8 @@ Sito statico per GitHub Pages: nessuna compilazione, basta caricare i file.
     copiato da `JusiThornWoodAdventure/ArtSource/video/jusy_trailer_it_youtube.mp4`. Quando ci sarà il trailer in inglese,
     mettilo come `jusy/trailer-en.mp4` e cambia `data-video` nello slider inglese.
 
+  - `willy/`: slider di Willy the (Malti)Poo (gioco verticale: trailer e schermate composti in 16:9, gioco al centro e lati sfocati). Trailer `willy/trailer.mp4` (senza testi, uguale per IT/EN) e schermate da `Willy/ArtSource/tools/promo_video.py`, fotogrammi registrati in gioco con `Willy/Tools/UnityEval/promo_rec.cs`. Icona `willy-icon.png` da `Willy/ArtSource/icona/C9_1024.png`.
+
 **Cache:** GitHub Pages fa tenere i file in cache per 10 minuti. Quando cambi CSS o script, alza il numero `?v=` nei
 collegamenti di tutte le pagine (es. `style.css?v=2` → `?v=3`), così i visitatori scaricano subito la versione nuova.
 
