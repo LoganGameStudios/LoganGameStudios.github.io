@@ -60,4 +60,4 @@ collegamenti di tutte le pagine (es. `style.css?v=2` → `?v=3`), così i visita
 ## Sfondo, donazioni e social (2026-12-14)
 - `assets/leaves.svg`: tessera 640x640 di foglie d'acero marroni sullo sfondo di `body` e `.about`; la genera `tools/foglie.py` (argomento = seme, poi copiare `leaves.svg` in `assets/`).
 - Donazioni (`#dona`, in fondo ai contatti, e tasto "Dona" nella barra): PayPal.me `logangamestuudios` come sul sito Dopamine, 1/2/5 EUR e importo libero.
-- Social nei contatti: YouTube, Instagram `logangames2026`, Facebook (pagina 1388704701000506), TikTok `@logangamestudios`.
+- Social nel piè di pagina (icone tonde, SVG nel codice): YouTube, Instagram `logangames2026`, Facebook (pagina 1388704701000506), TikTok `@logangamestudios`.

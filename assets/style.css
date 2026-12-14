@@ -231,3 +231,15 @@ body, .about { background-image: url("leaves.svg?v=11"); background-size: 640px 
 .nav nav a.nav-donate { background: var(--amber); color: #1a1408; padding: 6px 14px; border-radius: 999px; }
 .nav nav a.nav-donate:hover { background: var(--amber-deep); color: #1a1408; }
 #dona { scroll-margin-top: 90px; }
+
+/* social nel piè di pagina: icone tonde */
+footer .wrap { align-items: center; }
+footer .social { display: flex; gap: 10px; }
+footer .social a {
+  width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--sage); color: #fff8ea; transition: background .15s, transform .15s;
+}
+footer .social a:hover { background: var(--cream); transform: translateY(-2px); text-decoration: none; }
+footer .social svg { width: 20px; height: 20px; fill: currentColor; }
+footer .social svg[fill="none"] { fill: none; }
+@media (max-width: 560px) { footer .wrap { flex-direction: column; text-align: center; } }
