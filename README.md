@@ -38,7 +38,7 @@ Sito statico per GitHub Pages: nessuna compilazione, basta caricare i file.
 - `assets/slider.js`: slider delle schermate (frecce, puntini, dito, tastiera). Una voce `<div class="video" data-video="file.mp4">` mostra l'anteprima e scarica il video solo quando si preme play.
 - `assets/hero-1600.jpg` e `hero-960.jpg`: illustrazione in testa alla pagina (Robin e Jusy con l'albero antico del logo), fatta con ComfyUI
   in locale (`comfy-hero.js`, scena H5-albero-sinistra seed 7; originale in `LoganGameStudios-hero/H5-albero-sinistra-7.png`). Sul telefono viene tagliata più alta, centrata sui personaggi.
-- `assets/`: logo, avatar, anteprima per i link (`og.png`), icona del sito (`favicon.png`).
+- `assets/`: logo, avatar, anteprima per i link (`og.jpg`, 1200x630: testata ritagliata col nome, da `../LoganGameStudios-hero/og.html`), icona del sito (`favicon.png`).
 - `assets/games/`: icone e schermate dei giochi.
   - `robin/`: slider di Robin; la prima voce è il trailer `trailer.mp4` (lo stesso caricato su YouTube, `LculJZsMR4U`, a cui porta il link "Guarda su YouTube"), con anteprima `00_trailer.jpg`, copiato da `ClaudeHood/ArtSource/video/robin_trailer_en_upload.mp4`. Resto dello slider (da `ClaudeHood/Screenshots/sito`, ridotte a 1560x720 JPEG).
   - `jusy/it/` e `jusy/en/`: slider di Jusy, una serie per lingua (da
@@ -61,3 +61,9 @@ collegamenti di tutte le pagine (es. `style.css?v=2` → `?v=3`), così i visita
 - `assets/leaves.svg`: tessera 640x640 di foglie d'acero marroni sullo sfondo di `body` e `.about`; la genera `tools/foglie.py` (argomento = seme, poi copiare `leaves.svg` in `assets/`).
 - Donazioni (`#dona`, in fondo ai contatti, e tasto "Dona" nella barra): PayPal.me `logangamestuudios` come sul sito Dopamine, 1/2/5 EUR e importo libero.
 - Social nel piè di pagina (icone tonde, SVG nel codice): YouTube, Instagram `logangames2026`, Facebook (pagina 1388704701000506), TikTok `@logangamestudios`.
+
+## Lingue (2026-12-14)
+- `index.html` in italiano, inglese, francese e spagnolo: `<html data-langs="it en fr es">`, ogni testo ha uno `<span lang="xx">` per lingua; menu `.lang-menu` nella barra. Le pagine privacy restano IT/EN (senza `data-langs` = it en; chi ha scelto FR/ES le vede in inglese). `assets/lang.js` sceglie la lingua (salvata, poi quella del browser, poi inglese).
+- Elementi che valgono per più lingue: `data-langs="en fr es"` (slider inglese di Jusy, perché le schermate di Jusy esistono solo IT/EN).
+- Badge ufficiali di Google Play in `assets/badges/google-play-<lingua>.png` (scaricati da Google, ritagliati senza margini, non modificati).
+- Testata con Willy (2026-12-14, scelta A dell'utente): `LoganGameStudios-hero/H6-willy-7.png` = H5-albero-sinistra-7 con Willy aggiunto da Qwen (`comfy-willy-hero.sh`, riferimento `Willy/Assets/Resources/Art/storia/intro3.jpg`, montaggio `LoganGameStudios-hero/willy/monta.py`). Sul telefono il taglio 4:3 è a `object-position: 80%` per far vedere Willy. Vecchie in `LoganGameStudios-hero/backup_20261214/`.

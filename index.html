@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it">
+<html lang="it" data-langs="it en fr es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,54 +7,65 @@
   <meta name="description" content="LoganGameStudios: giochi d'avventura per tutta la famiglia, creati in Italia. Adventure games for the whole family, made in Italy.">
   <meta property="og:title" content="LoganGameStudios">
   <meta property="og:description" content="Giochi d'avventura per tutta la famiglia, creati in Italia.">
-  <meta property="og:image" content="assets/og.png?v=13">
+  <meta property="og:image" content="https://logangamestudios.github.io/assets/og.jpg?v=14">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#f6f0e1">
-  <link rel="icon" href="assets/favicon.png?v=13">
-  <link rel="apple-touch-icon" href="assets/avatar.png?v=13">
-  <link rel="stylesheet" href="assets/fonts.css?v=13">
-  <link rel="stylesheet" href="assets/style.css?v=13">
-  <script src="assets/lang.js?v=13"></script>
-  <script src="assets/slider.js?v=13" defer></script>
+  <link rel="icon" href="assets/favicon.png?v=14">
+  <link rel="apple-touch-icon" href="assets/avatar.png?v=14">
+  <link rel="stylesheet" href="assets/fonts.css?v=14">
+  <link rel="stylesheet" href="assets/style.css?v=14">
+  <script src="assets/lang.js?v=14"></script>
+  <script src="assets/slider.js?v=14" defer></script>
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/avatar.png?v=13" alt="">LoganGameStudios</a>
+    <a class="brand" href="#top"><img src="assets/avatar.png?v=14" alt="">LoganGameStudios</a>
     <nav>
-      <a href="#giochi"><span lang="it">Giochi</span><span lang="en">Games</span></a>
+      <a href="#giochi"><span lang="it">Giochi</span><span lang="en">Games</span><span lang="fr">Jeux</span><span lang="es">Juegos</span></a>
       <a href="#studio">Studio</a>
-      <a href="#contatti"><span lang="it">Contatti</span><span lang="en">Contact</span></a>
-      <a class="nav-donate" href="#dona"><span lang="it">Dona</span><span lang="en">Donate</span></a>
-      <button class="lang" data-lang-toggle aria-label="Cambia lingua / Change language"><span lang="it">EN</span><span lang="en">IT</span></button>
+      <a href="#contatti"><span lang="it">Contatti</span><span lang="en">Contact</span><span lang="fr">Contact</span><span lang="es">Contacto</span></a>
+      <a class="nav-donate" href="#dona"><span lang="it">Dona</span><span lang="en">Donate</span><span lang="fr"><span class="d-long">Faire un don</span><span class="d-short">Don</span></span><span lang="es">Donar</span></a>
+      <div class="lang-menu">
+        <button class="lang" type="button" data-lang-open aria-haspopup="true" aria-expanded="false" aria-label="Lingua / Language / Langue / Idioma"><span data-lang-current>IT</span> ▾</button>
+        <div class="lang-list" hidden>
+          <button type="button" data-set-lang="it">Italiano</button>
+          <button type="button" data-set-lang="en">English</button>
+          <button type="button" data-set-lang="fr">Français</button>
+          <button type="button" data-set-lang="es">Español</button>
+        </div>
+      </div>
     </nav>
   </div>
 </header>
 
 <main id="top">
   <section class="hero">
-    <img class="hero-art" src="assets/hero-1600.jpg?v=13" srcset="assets/hero-960.jpg?v=13 960w, assets/hero-1600.jpg?v=13 1600w" sizes="100vw" width="1600" height="672" alt="Robin e Jusy in viaggio tra i mondi, accanto al grande albero antico del logo">
+    <img class="hero-art" src="assets/hero-1600.jpg?v=14" srcset="assets/hero-960.jpg?v=14 960w, assets/hero-1600.jpg?v=14 1600w" sizes="100vw" width="1600" height="672" alt="Robin, Jusy e Willy in viaggio tra i mondi, accanto al grande albero antico del logo">
     <div class="wrap">
       <h1>
         <span lang="it">Piccoli mondi, grandi avventure</span>
-        <span lang="en">Small worlds, big adventures</span>
+        <span lang="en">Small worlds, big adventures</span><span lang="fr">Petits mondes, grandes aventures</span><span lang="es">Pequeños mundos, grandes aventuras</span>
       </h1>
       <p>
         <span lang="it">Giochi d'avventura per tutta la famiglia, nati in Italia: ogni gioco è un mondo tutto da esplorare.</span>
-        <span lang="en">Adventure games for the whole family, made in Italy: every game is a whole world waiting to be explored.</span>
+        <span lang="en">Adventure games for the whole family, made in Italy: every game is a whole world waiting to be explored.</span><span lang="fr">Des jeux d'aventure pour toute la famille, nés en Italie : chaque jeu est un monde entier à explorer.</span><span lang="es">Juegos de aventuras para toda la familia, nacidos en Italia: cada juego es un mundo entero por explorar.</span>
       </p>
-      <a class="btn" href="#giochi"><span lang="it">Scopri i giochi</span><span lang="en">Discover the games</span></a>
+      <a class="btn" href="#giochi"><span lang="it">Scopri i giochi</span><span lang="en">Discover the games</span><span lang="fr">Découvrir les jeux</span><span lang="es">Descubre los juegos</span></a>
     </div>
   </section>
 
   <section id="giochi">
     <div class="wrap">
-      <p class="eyebrow"><span lang="it">I nostri giochi</span><span lang="en">Our games</span></p>
-      <h2><span lang="it">Avventure da tenere in tasca</span><span lang="en">Adventures for your pocket</span></h2>
+      <p class="eyebrow"><span lang="it">I nostri giochi</span><span lang="en">Our games</span><span lang="fr">Nos jeux</span><span lang="es">Nuestros juegos</span></p>
+      <h2><span lang="it">Avventure da tenere in tasca</span><span lang="en">Adventures for your pocket</span><span lang="fr">Des aventures à glisser dans la poche</span><span lang="es">Aventuras para llevar en el bolsillo</span></h2>
       <p class="lead">
-        <span lang="it">Platform a enigmi per Android, disponibili in italiano, inglese, francese e spagnolo, pensati per divertirsi in tutta tranquillità a ogni età.</span>
-        <span lang="en">Puzzle platformers for Android, available in English, Italian, French and Spanish, made to be enjoyed at your own pace at any age.</span>
+        <span lang="it">Avventure per Android fra enigmi, magie e corse a perdifiato, in italiano, inglese, francese e spagnolo, pensate per divertirsi in tutta tranquillità a ogni età.</span>
+        <span lang="en">Android adventures full of puzzles, magic and breathless runs, in English, Italian, French and Spanish, made to be enjoyed at your own pace at any age.</span><span lang="fr">Des aventures pour Android entre énigmes, magie et courses effrénées, en français, italien, anglais et espagnol, pensées pour s'amuser tranquillement à tout âge.</span><span lang="es">Aventuras para Android entre enigmas, magia y carreras sin aliento, en español, italiano, inglés y francés, pensadas para divertirse con calma a cualquier edad.</span>
       </p>
 
       <div class="games">
@@ -66,10 +77,10 @@
                 <img src="assets/games/robin/00_trailer.jpg" alt="Robin the Hound — trailer">
                 <button class="play" type="button">
                   <span class="play-ico" aria-hidden="true"></span>
-                  <span lang="it">Guarda il trailer</span><span lang="en">Watch the trailer</span>
+                  <span lang="it">Guarda il trailer</span><span lang="en">Watch the trailer</span><span lang="fr">Voir la bande-annonce</span><span lang="es">Ver el tráiler</span>
                 </button>
                 <a class="yt-link" href="https://www.youtube.com/watch?v=LculJZsMR4U" target="_blank" rel="noopener">
-                  <span lang="it">Guarda su YouTube</span><span lang="en">Watch on YouTube</span>
+                  <span lang="it">Guarda su YouTube</span><span lang="en">Watch on YouTube</span><span lang="fr">Voir sur YouTube</span><span lang="es">Ver en YouTube</span>
                 </a>
               </div>
               <img src="assets/games/robin/01_menu.jpg" alt="Robin the Hound — menu principale" loading="lazy">
@@ -91,20 +102,20 @@
               <img src="assets/games/robin-icon.png" alt="">
               <div>
                 <h3>Robin the Hound</h3>
-                <span class="tag live"><span lang="it">Disponibile su Android</span><span lang="en">Out now on Android</span></span>
+                <span class="tag live"><span lang="it">Disponibile su Android</span><span lang="en">Out now on Android</span><span lang="fr">Disponible sur Android</span><span lang="es">Ya disponible en Android</span></span>
               </div>
             </header>
             <p>
               <span lang="it">Robin è un cagnolino curioso che vuole solo tornare alla sua cuccia. Annusa, salta, spingi scatole e scansa gatti dispettosi in 100 stanze a enigmi, più 10 stanze bonus: i sogni di Robin, ognuno più divertente dell'altro.</span>
-              <span lang="en">Robin is a curious little dog who just wants to get back to his kennel. Sniff, jump, push boxes and dodge mischievous cats through 100 puzzle rooms, plus 10 bonus rooms: Robin's dreams, each one more fun than the last.</span>
+              <span lang="en">Robin is a curious little dog who just wants to get back to his kennel. Sniff, jump, push boxes and dodge mischievous cats through 100 puzzle rooms, plus 10 bonus rooms: Robin's dreams, each one more fun than the last.</span><span lang="fr">Robin est un petit chien curieux qui veut juste retrouver sa niche. Flaire, saute, pousse des caisses et évite des chats farceurs dans 100 salles à énigmes, plus 10 salles bonus : les rêves de Robin, tous plus amusants les uns que les autres.</span><span lang="es">Robin es un perrito curioso que solo quiere volver a su caseta. Olfatea, salta, empuja cajas y esquiva gatos traviesos en 100 salas de enigmas, más 10 salas extra: los sueños de Robin, cada uno más divertido que el anterior.</span>
             </p>
             <ul>
-              <li><span lang="it">100 stanze + 10 sogni bonus</span><span lang="en">100 rooms + 10 bonus dreams</span></li>
-              <li><span lang="it">Stelle, palline sepolte e ossa d'oro da trovare</span><span lang="en">Stars, buried balls and golden bones to find</span></li>
-              <li><span lang="it">Adatto a tutte le età, annunci mai durante il gioco</span><span lang="en">Suitable for all ages, never ads during gameplay</span></li>
+              <li><span lang="it">100 stanze + 10 sogni bonus</span><span lang="en">100 rooms + 10 bonus dreams</span><span lang="fr">100 salles + 10 rêves bonus</span><span lang="es">100 salas + 10 sueños extra</span></li>
+              <li><span lang="it">Stelle, palline sepolte e ossa d'oro da trovare</span><span lang="en">Stars, buried balls and golden bones to find</span><span lang="fr">Des étoiles, des balles enterrées et des os en or à trouver</span><span lang="es">Estrellas, pelotas enterradas y huesos de oro por encontrar</span></li>
+              <li><span lang="it">Adatto a tutte le età, annunci mai durante il gioco</span><span lang="en">Suitable for all ages, never ads during gameplay</span><span lang="fr">Pour tous les âges, jamais de publicité pendant le jeu</span><span lang="es">Para todas las edades, nunca anuncios durante el juego</span></li>
             </ul>
             <div class="actions">
-              <a class="btn" href="https://play.google.com/store/apps/details?id=it.logangames.RobinTheHound" target="_blank" rel="noopener">Google Play</a>
+              <a class="play-badge" href="https://play.google.com/store/apps/details?id=it.logangames.RobinTheHound" target="_blank" rel="noopener"><img lang="it" src="assets/badges/google-play-it.png" alt="Disponibile su Google Play" width="646" height="192"><img lang="en" src="assets/badges/google-play-en.png" alt="Get it on Google Play" width="564" height="168"><img lang="fr" src="assets/badges/google-play-fr.png" alt="Disponible sur Google Play" width="646" height="192"><img lang="es" src="assets/badges/google-play-es.png" alt="Disponible en Google Play" width="646" height="192"></a>
               <a class="btn ghost" href="https://logangamestudios.itch.io/robin-the-hound" target="_blank" rel="noopener">itch.io</a>
               <a class="btn ghost" href="privacy/robin-the-hound.html">Privacy</a>
             </div>
@@ -113,7 +124,7 @@
 
         <article class="game" id="jusy">
           <!-- schermate di Jusy: una serie per lingua, si vede quella della lingua scelta -->
-          <div class="shot slider wide" data-slider lang="it">
+          <div class="shot slider wide" data-slider data-langs="it">
             <div class="slides" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Jusy Thornwood's Adventure">
               <!-- trailer ospitato sul sito (solo in italiano): si scarica solo quando si preme play -->
               <div class="video" data-video="assets/games/jusy/trailer.mp4">
@@ -138,14 +149,14 @@
             <button class="slide-btn next" type="button" aria-label="Immagine successiva">&#8250;</button>
             <div class="dots" aria-hidden="true"></div>
           </div>
-          <div class="shot slider wide" data-slider lang="en">
+          <div class="shot slider wide" data-slider data-langs="en fr es">
             <div class="slides" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Jusy Thornwood's Adventure">
               <!-- trailer ospitato sul sito (solo in italiano): si scarica solo quando si preme play -->
               <div class="video" data-video="assets/games/jusy/trailer.mp4">
                 <img src="assets/games/jusy/00_trailer.jpg" alt="Jusy Thornwood's Adventure — trailer">
                 <button class="play" type="button">
                   <span class="play-ico" aria-hidden="true"></span>
-                  <span>Watch the trailer</span>
+                  <span lang="en">Watch the trailer</span><span lang="fr">Voir la bande-annonce</span><span lang="es">Ver el tráiler</span>
                 </button>
               </div>
               <img src="assets/games/jusy/en/00_menu.jpg" alt="Jusy Thornwood's Adventure — main menu" loading="lazy">
@@ -168,20 +179,20 @@
               <img src="assets/games/jusy-icon.png" alt="">
               <div>
                 <h3>Jusy Thornwood's Adventure</h3>
-                <span class="tag live"><span lang="it">Disponibile su Android</span><span lang="en">Out now on Android</span></span>
+                <span class="tag live"><span lang="it">Disponibile su Android</span><span lang="en">Out now on Android</span><span lang="fr">Disponible sur Android</span><span lang="es">Ya disponible en Android</span></span>
               </div>
             </header>
             <p>
               <span lang="it">Jusy, la streghetta del Bosco di Spine, viene spinta in un portale dalla strega Malaspina. Per tornare a casa dovrà attraversare mondi sconosciuti e affrontare nemici agguerriti.</span>
-              <span lang="en">Jusy, the little witch of the Thornwood, is pushed through a portal by the witch Malaspina. To get home she will have to cross unknown worlds and face fierce enemies.</span>
+              <span lang="en">Jusy, the little witch of the Thornwood, is pushed through a portal by the witch Malaspina. To get home she will have to cross unknown worlds and face fierce enemies.</span><span lang="fr">Jusy, la petite sorcière du Bois d'Épines, est poussée dans un portail par la sorcière Malaspina. Pour rentrer chez elle, elle devra traverser des mondes inconnus et affronter des ennemis redoutables.</span><span lang="es">Jusy, la pequeña bruja del Bosque de Espinas, es empujada a un portal por la bruja Malaspina. Para volver a casa tendrá que cruzar mundos desconocidos y enfrentarse a enemigos feroces.</span>
             </p>
             <ul>
-              <li><span lang="it">Quattro magie: terra, vento, ghiaccio e fuoco</span><span lang="en">Four spells: earth, wind, ice and fire</span></li>
-              <li><span lang="it">Un boss in ogni mondo e i frammenti del sigillo da ritrovare</span><span lang="en">A boss in every world and seal fragments to recover</span></li>
-              <li><span lang="it">Ponti di radici, funghi giganti e liane ti spianeranno la strada verso casa!</span><span lang="en">Root bridges, giant mushrooms and vines will clear your way home!</span></li>
+              <li><span lang="it">Quattro magie: terra, vento, ghiaccio e fuoco</span><span lang="en">Four spells: earth, wind, ice and fire</span><span lang="fr">Quatre sorts : terre, vent, glace et feu</span><span lang="es">Cuatro hechizos: tierra, viento, hielo y fuego</span></li>
+              <li><span lang="it">Un boss in ogni mondo e i frammenti del sigillo da ritrovare</span><span lang="en">A boss in every world and seal fragments to recover</span><span lang="fr">Un boss dans chaque monde et des fragments du sceau à retrouver</span><span lang="es">Un jefe en cada mundo y fragmentos del sello por recuperar</span></li>
+              <li><span lang="it">Ponti di radici, funghi giganti e liane ti spianeranno la strada verso casa!</span><span lang="en">Root bridges, giant mushrooms and vines will clear your way home!</span><span lang="fr">Ponts de racines, champignons géants et lianes t'ouvriront le chemin du retour !</span><span lang="es">¡Puentes de raíces, setas gigantes y lianas te abrirán el camino a casa!</span></li>
             </ul>
             <div class="actions">
-              <a class="btn" href="https://play.google.com/store/apps/details?id=it.logangames.JusyThornWoodAdventure" target="_blank" rel="noopener">Google Play</a>
+              <a class="play-badge" href="https://play.google.com/store/apps/details?id=it.logangames.JusyThornWoodAdventure" target="_blank" rel="noopener"><img lang="it" src="assets/badges/google-play-it.png" alt="Disponibile su Google Play" width="646" height="192"><img lang="en" src="assets/badges/google-play-en.png" alt="Get it on Google Play" width="564" height="168"><img lang="fr" src="assets/badges/google-play-fr.png" alt="Disponible sur Google Play" width="646" height="192"><img lang="es" src="assets/badges/google-play-es.png" alt="Disponible en Google Play" width="646" height="192"></a>
               <a class="btn ghost" href="privacy/jusy-thornwood.html">Privacy</a>
             </div>
           </div>
@@ -196,7 +207,7 @@
                 <img src="assets/games/willy/00_trailer.jpg" alt="Willy the (Malti)Poo — trailer">
                 <button class="play" type="button">
                   <span class="play-ico" aria-hidden="true"></span>
-                  <span lang="it">Guarda il trailer</span><span lang="en">Watch the trailer</span>
+                  <span lang="it">Guarda il trailer</span><span lang="en">Watch the trailer</span><span lang="fr">Voir la bande-annonce</span><span lang="es">Ver el tráiler</span>
                 </button>
               </div>
               <img src="assets/games/willy/01_casa_scivolata.jpg" alt="Willy the (Malti)Poo — in casa, scivolata sotto i tavolini" loading="lazy">
@@ -213,17 +224,17 @@
               <img src="assets/games/willy-icon.png" alt="">
               <div>
                 <h3>Willy the (Malti)Poo</h3>
-                <span class="tag soon"><span lang="it">In arrivo</span><span lang="en">Coming soon</span></span>
+                <span class="tag soon"><span lang="it">In arrivo</span><span lang="en">Coming soon</span><span lang="fr">Bientôt disponible</span><span lang="es">Próximamente</span></span>
               </div>
             </header>
             <p>
               <span lang="it">Willy è un maltipoo bianco e riccio, e ha una certezza: il bagnetto no, mai! Aiutalo a scappare di casa e a correre fino al giardino: cambia corsia, salta pozzanghere, gatti e cani, scivola sotto i tavolini e abbaia per far scappare i gatti.</span>
-              <span lang="en">Willy is a curly white maltipoo, and he's sure of one thing: no bath, ever! Help him escape the house and run all the way to the garden: change lanes, jump over puddles, cats and dogs, slide under tables and bark to scare the cats away.</span>
+              <span lang="en">Willy is a curly white maltipoo, and he's sure of one thing: no bath, ever! Help him escape the house and run all the way to the garden: change lanes, jump over puddles, cats and dogs, slide under tables and bark to scare the cats away.</span><span lang="fr">Willy est un maltipoo blanc et frisé, et il est sûr d'une chose : le bain, jamais ! Aide-le à s'échapper de la maison et à courir jusqu'au jardin : change de couloir, saute par-dessus les flaques, les chats et les chiens, glisse sous les tables et aboie pour faire fuir les chats.</span><span lang="es">Willy es un maltipoo blanco y rizado, y tiene una cosa clara: ¡el baño, nunca! Ayúdale a escapar de casa y a correr hasta el jardín: cambia de carril, salta charcos, gatos y perros, deslízate bajo las mesas y ladra para ahuyentar a los gatos.</span>
             </p>
             <ul>
-              <li><span lang="it">20 livelli in due mondi: la casa e il giardino</span><span lang="en">20 levels in two worlds: the house and the garden</span></li>
-              <li><span lang="it">Tre stelle in ogni livello: biscotti e osso d'oro</span><span lang="en">Three stars per level: cookies and the golden bone</span></li>
-              <li><span lang="it">Ispirato a un cane vero</span><span lang="en">Inspired by a real dog</span></li>
+              <li><span lang="it">20 livelli in due mondi: la casa e il giardino</span><span lang="en">20 levels in two worlds: the house and the garden</span><span lang="fr">20 niveaux dans deux mondes : la maison et le jardin</span><span lang="es">20 niveles en dos mundos: la casa y el jardín</span></li>
+              <li><span lang="it">Tre stelle in ogni livello: biscotti e osso d'oro</span><span lang="en">Three stars per level: cookies and the golden bone</span><span lang="fr">Trois étoiles par niveau : biscuits et os en or</span><span lang="es">Tres estrellas por nivel: galletas y el hueso de oro</span></li>
+              <li><span lang="it">Ispirato a un cane vero</span><span lang="en">Inspired by a real dog</span><span lang="fr">Inspiré d'un vrai chien</span><span lang="es">Inspirado en un perro de verdad</span></li>
             </ul>
             <div class="actions">
               <a class="btn ghost" href="privacy/willy.html">Privacy</a>
@@ -236,18 +247,18 @@
 
   <section id="studio" class="about">
     <div class="wrap">
-      <img src="assets/avatar.png?v=13" alt="LoganGameStudios" loading="lazy">
+      <img src="assets/avatar.png?v=14" alt="LoganGameStudios" loading="lazy">
       <div>
         <p class="eyebrow">Studio</p>
-        <h2><span lang="it">Un piccolo studio indie</span><span lang="en">A small indie studio</span></h2>
+        <h2><span lang="it">Un piccolo studio indie</span><span lang="en">A small indie studio</span><span lang="fr">Un petit studio indépendant</span><span lang="es">Un pequeño estudio indie</span></h2>
         <p>
           <span lang="it">LoganGameStudios crea giochi d'avventura e fantasy: piccoli mondi da esplorare, pieni di segreti, magia e personaggi che restano nel cuore. Ogni gioco viene ideato con cura, provato a lungo e rifinito in ogni dettaglio.</span>
-          <span lang="en">LoganGameStudios makes adventure and fantasy games: small worlds to explore, full of secrets, magic and characters who stay with you. Every game is carefully designed, thoroughly tested and polished down to the last detail.</span>
+          <span lang="en">LoganGameStudios makes adventure and fantasy games: small worlds to explore, full of secrets, magic and characters who stay with you. Every game is carefully designed, thoroughly tested and polished down to the last detail.</span><span lang="fr">LoganGameStudios crée des jeux d'aventure et de fantasy : de petits mondes à explorer, pleins de secrets, de magie et de personnages qui restent dans le cœur. Chaque jeu est imaginé avec soin, longuement testé et peaufiné dans les moindres détails.</span><span lang="es">LoganGameStudios crea juegos de aventuras y fantasía: pequeños mundos por explorar, llenos de secretos, magia y personajes que se quedan en el corazón. Cada juego se diseña con cuidado, se prueba a fondo y se pule hasta el último detalle.</span>
         </p>
         <div class="values">
-          <div><b><span lang="it">Per tutti</span><span lang="en">For everyone</span></b><span><span lang="it">Giochi adatti a grandi e piccoli.</span><span lang="en">Games for kids and grown-ups.</span></span></div>
-          <div><b><span lang="it">Curati</span><span lang="en">Carefully made</span></b><span><span lang="it">Livelli costruiti e testati uno per uno.</span><span lang="en">Levels built and tested one by one.</span></span></div>
-          <div><b><span lang="it">Rilassanti</span><span lang="en">Relaxing</span></b><span><span lang="it">Niente annunci mentre giochi.</span><span lang="en">No ads while you play.</span></span></div>
+          <div><b><span lang="it">Per tutti</span><span lang="en">For everyone</span><span lang="fr">Pour tous</span><span lang="es">Para todos</span></b><span><span lang="it">Giochi adatti a grandi e piccoli.</span><span lang="en">Games for kids and grown-ups.</span><span lang="fr">Des jeux pour petits et grands.</span><span lang="es">Juegos para pequeños y mayores.</span></span></div>
+          <div><b><span lang="it">Curati</span><span lang="en">Carefully made</span><span lang="fr">Soignés</span><span lang="es">Cuidados</span></b><span><span lang="it">Livelli costruiti e testati uno per uno.</span><span lang="en">Levels built and tested one by one.</span><span lang="fr">Des niveaux construits et testés un par un.</span><span lang="es">Niveles construidos y probados uno a uno.</span></span></div>
+          <div><b><span lang="it">Rilassanti</span><span lang="en">Relaxing</span><span lang="fr">Relaxants</span><span lang="es">Relajantes</span></b><span><span lang="it">Niente annunci mentre giochi.</span><span lang="en">No ads while you play.</span><span lang="fr">Pas de publicité pendant que tu joues.</span><span lang="es">Sin anuncios mientras juegas.</span></span></div>
         </div>
       </div>
     </div>
@@ -255,11 +266,11 @@
 
   <section id="contatti" class="contact">
     <div class="wrap">
-      <p class="eyebrow"><span lang="it">Contatti</span><span lang="en">Contact</span></p>
-      <h2><span lang="it">Scrivici</span><span lang="en">Get in touch</span></h2>
+      <p class="eyebrow"><span lang="it">Contatti</span><span lang="en">Contact</span><span lang="fr">Contact</span><span lang="es">Contacto</span></p>
+      <h2><span lang="it">Scrivici</span><span lang="en">Get in touch</span><span lang="fr">Écris-nous</span><span lang="es">Escríbenos</span></h2>
       <p class="lead">
         <span lang="it">Domande, segnalazioni o idee per i prossimi giochi? Ci fa piacere leggerle.</span>
-        <span lang="en">Questions, bug reports or ideas for the next games? We'd love to hear them.</span>
+        <span lang="en">Questions, bug reports or ideas for the next games? We'd love to hear them.</span><span lang="fr">Des questions, des bugs à signaler ou des idées pour les prochains jeux ? Nous serons ravis de te lire.</span><span lang="es">¿Preguntas, errores o ideas para los próximos juegos? Nos encantará leerte.</span>
       </p>
       <div class="actions">
         <a class="btn" href="mailto:logangamestudios@gmail.com" title="logangamestudios@gmail.com">E-Mail</a>
@@ -270,13 +281,13 @@
       <div class="donate" id="dona">
         <p>
           <span lang="it">Ti piacciono i nostri giochi? Puoi sostenerci con una piccola donazione (facoltativa, si paga sul sito di PayPal):</span>
-          <span lang="en">Enjoying our games? You can support us with a small donation (optional, paid on the PayPal website):</span>
+          <span lang="en">Enjoying our games? You can support us with a small donation (optional, paid on the PayPal website):</span><span lang="fr">Tu aimes nos jeux ? Tu peux nous soutenir avec un petit don (facultatif, payé sur le site de PayPal) :</span><span lang="es">¿Te gustan nuestros juegos? Puedes apoyarnos con un pequeño donativo (opcional, se paga en la web de PayPal):</span>
         </p>
         <div class="actions">
           <a class="btn ghost" href="https://paypal.me/logangamestuudios/1EUR" target="_blank" rel="noopener noreferrer">1 €</a>
           <a class="btn ghost" href="https://paypal.me/logangamestuudios/2EUR" target="_blank" rel="noopener noreferrer">2 €</a>
           <a class="btn ghost" href="https://paypal.me/logangamestuudios/5EUR" target="_blank" rel="noopener noreferrer">5 €</a>
-          <a class="btn ghost" href="https://paypal.me/logangamestuudios" target="_blank" rel="noopener noreferrer"><span lang="it">Altro importo</span><span lang="en">Other amount</span></a>
+          <a class="btn ghost" href="https://paypal.me/logangamestuudios" target="_blank" rel="noopener noreferrer"><span lang="it">Altro importo</span><span lang="en">Other amount</span><span lang="fr">Autre montant</span><span lang="es">Otro importe</span></a>
         </div>
       </div>
     </div>
@@ -287,10 +298,10 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="foot-logo" href="#top"><img src="assets/avatar.png?v=13" alt="" width="52" height="52" loading="lazy">LoganGameStudios</a>
+        <a class="foot-logo" href="#top"><img src="assets/avatar.png?v=14" alt="" width="52" height="52" loading="lazy">LoganGameStudios</a>
         <p>
           <span lang="it">Piccoli giochi d'avventura fatti con cura in Italia, per giocare in tranquillità a ogni età.</span>
-          <span lang="en">Small adventure games lovingly made in Italy, to enjoy at your own pace at any age.</span>
+          <span lang="en">Small adventure games lovingly made in Italy, to enjoy at your own pace at any age.</span><span lang="fr">De petits jeux d'aventure faits avec soin en Italie, pour jouer tranquillement à tout âge.</span><span lang="es">Pequeños juegos de aventuras hechos con cariño en Italia, para jugar con calma a cualquier edad.</span>
         </p>
         <div class="social">
           <a href="https://www.youtube.com/@LoganGameStudios" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
@@ -300,28 +311,28 @@
         </div>
       </div>
       <nav class="foot-col" aria-label="Giochi / Games">
-        <h3><span lang="it">Giochi</span><span lang="en">Games</span></h3>
+        <h3><span lang="it">Giochi</span><span lang="en">Games</span><span lang="fr">Jeux</span><span lang="es">Juegos</span></h3>
         <a href="#robin">Robin the Hound</a>
         <a href="#jusy">Jusy Thornwood's Adventure</a>
         <a href="#willy">Willy the (Malti)Poo</a>
       </nav>
       <nav class="foot-col" aria-label="Studio">
         <h3>Studio</h3>
-        <a href="#studio"><span lang="it">Chi siamo</span><span lang="en">About us</span></a>
-        <a href="#contatti"><span lang="it">Contatti</span><span lang="en">Contact</span></a>
+        <a href="#studio"><span lang="it">Chi siamo</span><span lang="en">About us</span><span lang="fr">Qui sommes-nous</span><span lang="es">Quiénes somos</span></a>
+        <a href="#contatti"><span lang="it">Contatti</span><span lang="en">Contact</span><span lang="fr">Contact</span><span lang="es">Contacto</span></a>
         <a href="https://logangamestudios.itch.io/" target="_blank" rel="noopener">itch.io</a>
         <a href="https://github.com/LoganGameStudios" target="_blank" rel="noopener">GitHub</a>
       </nav>
       <div class="foot-col foot-support">
-        <h3><span lang="it">Sostienici</span><span lang="en">Support us</span></h3>
-        <p><span lang="it">Se i nostri giochi ti hanno fatto sorridere, puoi offrirci un caffè.</span><span lang="en">If our games made you smile, you can buy us a coffee.</span></p>
-        <a class="btn" href="#dona"><span lang="it">Dona</span><span lang="en">Donate</span></a>
+        <h3><span lang="it">Sostienici</span><span lang="en">Support us</span><span lang="fr">Soutiens-nous</span><span lang="es">Apóyanos</span></h3>
+        <p><span lang="it">Se i nostri giochi ti hanno fatto sorridere, puoi offrirci un caffè.</span><span lang="en">If our games made you smile, you can buy us a coffee.</span><span lang="fr">Si nos jeux t'ont fait sourire, tu peux nous offrir un café.</span><span lang="es">Si nuestros juegos te han hecho sonreír, puedes invitarnos a un café.</span></p>
+        <a class="btn" href="#dona"><span lang="it">Dona</span><span lang="en">Donate</span><span lang="fr">Faire un don</span><span lang="es">Donar</span></a>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year">2026</span> LoganGameStudios · Made in Italy</span>
       <span class="foot-legal">
-        <a href="privacy/sito.html"><span lang="it">Privacy e cookie</span><span lang="en">Privacy and cookies</span></a>
+        <a href="privacy/sito.html"><span lang="it">Privacy e cookie</span><span lang="en">Privacy and cookies</span><span lang="fr">Confidentialité et cookies</span><span lang="es">Privacidad y cookies</span></a>
         <a href="mailto:logangamestudios@gmail.com">logangamestudios@gmail.com</a>
       </span>
     </div>
