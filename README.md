@@ -56,3 +56,8 @@ collegamenti di tutte le pagine (es. `style.css?v=2` → `?v=3`), così i visita
 ## Da aggiungere più avanti
 - Quando Jusy Thornwood's Adventure esce: nella sua scheda cambia "In arrivo" in "Disponibile", aggiungi il pulsante
   Google Play (`it.logangames.JusyThornWoodAdventure`) e la sua pagina in `privacy/`.
+
+## Sfondo, donazioni e social (2026-12-14)
+- `assets/leaves.svg`: tessera 640x640 di foglie d'acero marroni sullo sfondo di `body` e `.about`; la genera `tools/foglie.py` (argomento = seme, poi copiare `leaves.svg` in `assets/`).
+- Donazioni (`#dona`, in fondo ai contatti, e tasto "Dona" nella barra): PayPal.me `logangamestuudios` come sul sito Dopamine, 1/2/5 EUR e importo libero.
+- Social nei contatti: YouTube, Instagram `logangames2026`, Facebook (pagina 1388704701000506), TikTok `@logangamestudios`.

@@ -208,7 +208,9 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
 @media (max-width: 560px) {
   /* sul telefono un taglio più alto, centrato su Robin e Jusy */
   .hero-art { aspect-ratio: 4 / 3; object-position: 62% 50%; }
-  .nav nav a:not(.lang) { display: none; }
+  .nav nav a:not(.lang):not(.nav-donate) { display: none; }
+  .brand { font-size: 20px; gap: 8px; } .brand img { width: 32px; height: 32px; }
+  .nav nav { gap: 10px; } .nav nav a.nav-donate { padding: 5px 12px; font-size: 14px; }
   .game .body { padding: 22px; }
   section { padding: 56px 0; }
   /* slider basso sul telefono: pulsante del trailer e nota più piccoli */
@@ -217,3 +219,15 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
   .video .play-ico::after { left: 9px; top: 6px; border-width: 6px 0 6px 9px; }
   .video .yt-link { right: 8px; top: 8px; font-size: 11px; padding: 3px 9px; }
 }
+
+/* donazioni in fondo ai contatti (PayPal, come sul sito Dopamine) */
+.contact .donate { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line); }
+.contact .donate p { margin: 0 auto 14px; max-width: 560px; font-size: .95rem; opacity: .85; }
+
+/* foglie d'acero sullo sfondo (assets/leaves.svg, generata da tools/foglie.py) */
+body, .about { background-image: url("leaves.svg?v=11"); background-size: 640px 640px; }
+.about { background-position: 320px 200px; }
+/* tasto Dona nella barra in alto */
+.nav nav a.nav-donate { background: var(--amber); color: #1a1408; padding: 6px 14px; border-radius: 999px; }
+.nav nav a.nav-donate:hover { background: var(--amber-deep); color: #1a1408; }
+#dona { scroll-margin-top: 90px; }
