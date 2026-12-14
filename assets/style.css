@@ -225,7 +225,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
 .contact .donate p { margin: 0 auto 14px; max-width: 560px; font-size: .95rem; opacity: .85; }
 
 /* foglie d'acero sullo sfondo (assets/leaves.svg, generata da tools/foglie.py) */
-body, .about { background-image: url("leaves.svg?v=11"); background-size: 640px 640px; }
+body, .about { background-image: url("leaves.svg?v=12"); background-size: 640px 640px; }
 .about { background-position: 320px 200px; }
 /* tasto Dona nella barra in alto */
 .nav nav a.nav-donate { background: var(--amber); color: #1a1408; padding: 6px 14px; border-radius: 999px; }
