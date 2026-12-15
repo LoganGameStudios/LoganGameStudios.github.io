@@ -229,7 +229,7 @@ h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 5vw, 48
 .contact .donate p { margin: 0 auto 14px; max-width: 560px; font-size: .95rem; opacity: .85; }
 
 /* foglie d'acero sullo sfondo (assets/leaves.svg, generata da tools/foglie.py) */
-body, .about { background-image: url("leaves.svg?v=14"); background-size: 640px 640px; }
+body, .about { background-image: url("leaves.svg?v=15"); background-size: 640px 640px; }
 .about { background-position: 320px 200px; }
 /* tasto Dona nella barra in alto */
 .nav nav a.nav-donate { background: var(--amber); color: #1a1408; padding: 6px 14px; border-radius: 999px; }
@@ -239,7 +239,7 @@ body, .about { background-image: url("leaves.svg?v=14"); background-size: 640px 
 
 /* piè di pagina: fascia scura a colonne (marchio e social, giochi, studio, sostegno) */
 .site-footer { background: #2e1b11; color: #e9dcc4; padding: 56px 0 0; font-size: 15px; position: relative; }
-.site-footer::before { content: ""; position: absolute; inset: 0; background: url("leaves.svg?v=14") 0 0 / 640px 640px; opacity: .35; filter: invert(1) sepia(1) saturate(.6) brightness(.9); pointer-events: none; }
+.site-footer::before { content: ""; position: absolute; inset: 0; background: url("leaves.svg?v=15") 0 0 / 640px 640px; opacity: .35; filter: invert(1) sepia(1) saturate(.6) brightness(.9); pointer-events: none; }
 .site-footer .wrap { position: relative; }
 .foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.2fr; gap: 36px; padding-bottom: 40px; }
 .foot-logo { display: flex; align-items: center; gap: 12px; color: #fff8ea; font-family: var(--serif); font-size: 28px; font-weight: 600; }
