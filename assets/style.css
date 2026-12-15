@@ -99,7 +99,7 @@ h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 5vw, 48
 
 /* giochi */
 .games { display: grid; gap: 28px; }
-/* scheda di un gioco: immagini sopra a tutta larghezza, testo sotto */
+/* scheda di un gioco: titolo in alto, immagini e trailer a tutta larghezza, descrizione sotto */
 .game {
   display: block;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
@@ -160,10 +160,10 @@ h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 5vw, 48
 .game .body {
   padding: 28px 32px 32px;
   display: grid; grid-template-columns: 1.2fr 1fr; column-gap: 44px; row-gap: 14px;
-  grid-template-areas: "head head" "text list" "text act";
+  grid-template-areas: "text list" "text act";
   align-items: start;
 }
-.game header { grid-area: head; display: flex; align-items: center; gap: 16px; }
+.game .game-head { display: flex; align-items: center; gap: 16px; padding: 24px 32px 22px; }
 .game .body > p { grid-area: text; }
 .game .body > ul { grid-area: list; }
 .game .body > .actions { grid-area: act; }
@@ -204,7 +204,7 @@ h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 5vw, 48
 .doc a { word-break: break-word; }
 
 @media (max-width: 860px) {
-  .game .body { grid-template-columns: 1fr; grid-template-areas: "head" "text" "list" "act"; }
+  .game .body { grid-template-columns: 1fr; grid-template-areas: "text" "list" "act"; }
   .about .wrap { grid-template-columns: 1fr; text-align: center; }
   .about img { width: 200px; margin: 0 auto; }
   .values { grid-template-columns: 1fr; text-align: left; }
@@ -216,6 +216,9 @@ h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 5vw, 48
   .brand { font-size: 20px; gap: 8px; } .brand img { width: 32px; height: 32px; }
   .nav nav { gap: 10px; } .nav nav a.nav-donate { padding: 5px 12px; font-size: 14px; }
   .game .body { padding: 22px; }
+  .game .game-head { padding: 18px 22px 16px; gap: 12px; }
+  .game .game-head img { width: 56px; height: 56px; border-radius: 14px; }
+  .game h3 { font-size: 26px; }
   section { padding: 56px 0; }
   /* slider basso sul telefono: pulsante del trailer e nota più piccoli */
   .video .play { gap: 8px; padding: 7px 14px 7px 8px; font-size: 14px; }
@@ -229,7 +232,7 @@ h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 5vw, 48
 .contact .donate p { margin: 0 auto 14px; max-width: 560px; font-size: .95rem; opacity: .85; }
 
 /* foglie d'acero sullo sfondo (assets/leaves.svg, generata da tools/foglie.py) */
-body, .about { background-image: url("leaves.svg?v=15"); background-size: 640px 640px; }
+body, .about { background-image: url("leaves.svg?v=16"); background-size: 640px 640px; }
 .about { background-position: 320px 200px; }
 /* tasto Dona nella barra in alto */
 .nav nav a.nav-donate { background: var(--amber); color: #1a1408; padding: 6px 14px; border-radius: 999px; }
@@ -239,7 +242,7 @@ body, .about { background-image: url("leaves.svg?v=15"); background-size: 640px 
 
 /* piè di pagina: fascia scura a colonne (marchio e social, giochi, studio, sostegno) */
 .site-footer { background: #2e1b11; color: #e9dcc4; padding: 56px 0 0; font-size: 15px; position: relative; }
-.site-footer::before { content: ""; position: absolute; inset: 0; background: url("leaves.svg?v=15") 0 0 / 640px 640px; opacity: .35; filter: invert(1) sepia(1) saturate(.6) brightness(.9); pointer-events: none; }
+.site-footer::before { content: ""; position: absolute; inset: 0; background: url("leaves.svg?v=16") 0 0 / 640px 640px; opacity: .35; filter: invert(1) sepia(1) saturate(.6) brightness(.9); pointer-events: none; }
 .site-footer .wrap { position: relative; }
 .foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.2fr; gap: 36px; padding-bottom: 40px; }
 .foot-logo { display: flex; align-items: center; gap: 12px; color: #fff8ea; font-family: var(--serif); font-size: 28px; font-weight: 600; }
